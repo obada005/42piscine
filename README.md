@@ -1,2 +1,2 @@
 # 42piscine
-42piscine modules of c, sh, and rush.
+Modules of c, sh, and rush of my own solutions.
